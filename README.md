@@ -10,6 +10,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0238-product-of-array-except-self) |
 | [0322-coin-change](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0435-non-overlapping-intervals) |
 | [0704-binary-search](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0704-binary-search) |
@@ -127,4 +128,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0322-coin-change) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/YashCoder25/Leetcode-With-Python/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
